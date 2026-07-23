@@ -1,0 +1,20 @@
+Dataset Name:
+Our World in Data Complete COVID-19 Dataset
+
+Primary CSV Download Link:
+https://covid.ourworldindata.org/data/owid-covid-data.csv
+
+Documentation:
+https://docs.owid.io/projects/covid/en/latest/dataset.html
+
+GitHub CSV Page:
+https://github.com/owid/covid-19-data/blob/master/public/data/owid-covid-data.csv
+
+Recommended Local File Name:
+owid-covid-data.csv
+
+Recommended Save Location:
+data/owid-covid-data.csv
+
+Student Instruction:
+Download the CSV file from the Primary CSV Download Link and save it in your project folder inside the data folder.
